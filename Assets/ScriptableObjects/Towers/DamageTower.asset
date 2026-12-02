@@ -17,7 +17,7 @@ MonoBehaviour:
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
   cost: 100
   sellValue: 75
-  range: 5
+  range: 3
   fireRate: 5
   damage: 10
   projectileSpeed: 5

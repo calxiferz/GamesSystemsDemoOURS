@@ -543,7 +543,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467f47394ca10964eb18493ea4e1c99d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResourceManager
-  startingResources: 10000
+  startingResources: 100
   resourcesText: {fileID: 1526947618}
 --- !u!1 &265142204
 GameObject:
@@ -920,12 +920,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 21075871}
-  - {fileID: 1593103231}
   - {fileID: 1542882469}
   - {fileID: 395089613}
   - {fileID: 867270007}
   - {fileID: 1070138642}
   - {fileID: 198489146}
+  - {fileID: 1593103231}
   m_Father: {fileID: 1275180295}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1655,6 +1655,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaveSpawner
   waves:
   - {fileID: 11400000, guid: 42ed8e6a65bca5743adf212a41ae7eaf, type: 2}
+  - {fileID: 11400000, guid: fdc5346cbece0ff4eab2c3ce86f64887, type: 2}
+  - {fileID: 11400000, guid: 1732c4104dee1e947b9f7345687a3e65, type: 2}
   spawnPoint: {fileID: 2067585770}
   pathPoints:
   - {fileID: 307475428}
@@ -3644,7 +3646,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 649773f8e3d99aa4a8a3ad69a16a7b1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthManager
-  startingHealth: 10
+  startingHealth: 100
   healthText: {fileID: 1123920597}
 --- !u!1 &1329827112
 GameObject:
@@ -4779,7 +4781,7 @@ Transform:
   m_GameObject: {fileID: 1658305305}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -996.09, y: -655.6, z: 0}
+  m_LocalPosition: {x: -996.09, y: -655.46, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6469,7 +6471,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 6f33d626173874f4bbf024e49c755b3d, type: 2}
   - serializedVersion: 2
     m_RefCount: 0
-    m_Data: {fileID: 11400000, guid: 6c853048b4569cc4eb59101a4a49cafc, type: 2}
+    m_Data: {fileID: 11400000, guid: fcdfc686b5825654fb8e3cf597bb011f, type: 2}
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: 11400000, guid: c74808fa95aed6b46acb8af3aa0d2529, type: 2}
@@ -6515,6 +6517,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 33
     m_Data: {fileID: 11400000, guid: 6fbf425b5e710b948934ec733ac723b9, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: 80682d1ce1b15904780aee80c31eb92c, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 4
@@ -6569,10 +6574,13 @@ Tilemap:
     m_Data: {fileID: -4091188153091902185, guid: 9f4d25baf54792a41842047692ae7924, type: 3}
   - serializedVersion: 2
     m_RefCount: 0
-    m_Data: {fileID: -8671727533648739230, guid: 9126e38ed18bf3a40b253d04ff5d1840, type: 3}
+    m_Data: {fileID: -1962167666830628099, guid: ea5578cc06406cd4d98c4e8214876a01, type: 3}
   - serializedVersion: 2
     m_RefCount: 33
     m_Data: {fileID: -6643230195452080678, guid: 545954d24ab2aa8408d3e449ccfa19af, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 3445779307030960759, guid: 751995b70b0abad4ea38af6f261f7930, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 99

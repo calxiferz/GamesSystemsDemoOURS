@@ -18,10 +18,10 @@ MonoBehaviour:
   cost: 75
   sellValue: 55
   range: 5
-  fireRate: 15
+  fireRate: 7
   damage: 2
-  projectileSpeed: 15
-  targetMode: 0
+  projectileSpeed: 10
+  targetMode: 2
   effectType: 0
   slowMultiplier: 0.1
   slowDuration: 2

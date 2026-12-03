@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Boss
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   displayName: Boss
-  prefab: {fileID: 4713701041789463997, guid: dfdef981e47874340aeb15070793a60a, type: 3}
-  maxHealth: 500
+  prefab: {fileID: 4713701041789463997, guid: 67b76375589d1444c98a4a008cc07505, type: 3}
+  maxHealth: 300
   moveSpeed: 1
   reward: 30
   livesDamage: 25

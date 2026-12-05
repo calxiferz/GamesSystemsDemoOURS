@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   displayName: Enemy4
   prefab: {fileID: 4713701041789463997, guid: 207f32f110265ac4e9f483367b2eedbf, type: 3}
-  maxHealth: 200
+  maxHealth: 350
   moveSpeed: 1.25
   reward: 15
   livesDamage: 15

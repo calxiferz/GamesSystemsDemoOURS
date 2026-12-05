@@ -104,5 +104,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb3dd1536cb07a4458517088b57f044f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  duration: 0.35
   maxScale: 10
+  duration: 0.35
+  startScale: 0.1

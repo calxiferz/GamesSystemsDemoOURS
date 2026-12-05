@@ -40,16 +40,16 @@ MonoBehaviour:
   upgradeLevels:
   - levelName: Level 2
     upgradeCost: 75
-    damageBonus: 2
-    rangeBonus: 0.3
-    fireRateBonus: 1
+    damageBonus: 3
+    rangeBonus: 0.25
+    fireRateBonus: 0.0625
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0

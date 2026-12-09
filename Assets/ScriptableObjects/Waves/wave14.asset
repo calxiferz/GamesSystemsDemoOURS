@@ -23,7 +23,7 @@ MonoBehaviour:
     delayAfterSpawn: 1.75
   - enemy: {fileID: 11400000, guid: ad029f5e16702174686edd679442b220, type: 2}
     delayAfterSpawn: 1.75
-  - enemy: {fileID: 11400000, guid: ec7b507217262704cb50110a3b279550, type: 2}
+  - enemy: {fileID: 11400000, guid: d2c544f3ac7603946a736ce804ada81f, type: 2}
     delayAfterSpawn: 1.75
   - enemy: {fileID: 11400000, guid: 1a1cc3cfbb1f93540b20b3900c0668f1, type: 2}
     delayAfterSpawn: 1.75

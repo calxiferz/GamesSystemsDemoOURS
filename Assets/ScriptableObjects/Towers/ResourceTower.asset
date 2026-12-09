@@ -35,8 +35,8 @@ MonoBehaviour:
   burnDamagePerTick: 5
   burnDuration: 2
   burnTickRate: 0.5
-  resourceGain: 5
-  resourceInterval: 5
+  resourceGain: 6
+  resourceInterval: 4
   upgradeLevels:
   - levelName: Level 2
     upgradeCost: 115
@@ -54,5 +54,5 @@ MonoBehaviour:
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
-    resourceGainBonus: 1
+    resourceGainBonus: 2
     resourceIntervalMultiplier: 0.75
